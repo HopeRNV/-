@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Бронирование | Банкетам.Нет</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo-block">
+                <div class="logo-place"><img src="/assets/img/04.png" alt="Логотип Банкетам.Нет"></div>
+                <div class="logo-text">БАНКЕТАМ.НЕТ<span>царские банкеты</span></div>
+            </div>
+            <div class="global-nav">
+                <a href="index.html" class="nav-link">Главная</a>
+                <a href="register.html" class="nav-link">Регистрация</a>
+                <a href="login.html" class="nav-link">Вход</a>
+                <a href="dashboard.html" class="nav-link">Личный кабинет</a>
+                <a href="booking.html" class="nav-link active">Забронировать</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="gold-header">
+                <h1>ОФОРМЛЕНИЕ ЗАЯВКИ</h1>
+                <p>Выберите помещение для вашего торжества</p>
+            </div>
+            <div class="form-section">
+                <form action="dashboard.html" method="get">
+                    <div class="form-group">
+                        <label>Выберите помещение <span class="required-star">*</span></label>
+                        <select name="room" required>
+                            <option value="">-- Выберите зал --</option>
+                            <option value="hall">Императорский зал (до 150 гостей)</option>
+                            <option value="restaurant">Царский ресторан (до 80 гостей)</option>
+                            <option value="summer">Летняя веранда «Золотой сад» (до 100 гостей)</option>
+                            <option value="closed">Закрытая веранда «Бриллиант» (до 60 гостей)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Дата начала банкета <span class="required-star">*</span></label>
+                        <input type="text" placeholder="ДД.ММ.ГГГГ" name="date" required>
+                        <div class="hint">Пример: 25.12.2024</div>
+                    </div>
+
+                    
+
+                   
+
+                    <div class="form-group">
+                        <label>Способ оплаты <span class="required-star">*</span></label>
+                        <select name="payment" required>
+                            <option value="">-- Выберите способ --</option>
+                            <option value="cash">Наличные</option>
+                            <option value="card">Банковская карта</option>
+                            <option value="cashless">Безналичный расчёт</option>
+                        </select>
+                    </div>
+
+
+                   <button type="submit" onclick="showConfetti()">ОТПРАВИТЬ ЗАЯВКУ</button>
+                </form>
+
+                <div class="nav-links">
+                    <a href="dashboard.html">← Вернуться в личный кабинет</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-copyright">© 2024 Банкетам.Нет — царские банкеты</div>
+                <div class="footer-social">
+                    <a href="#" class="social-link"><i class="bi bi-telegram"></i></a>
+                    <a href="#" class="social-link"><i class="bi bi-whatsapp"></i></a>
+                    <a href="#" class="social-link"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="bi bi-vk"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+<script>
+    // Функция создания конфетти
+    function showConfetti() {
+        const colors = ['#DAA520', '#DC143C', '#006400', '#FFDAB9', '#FFFDD0'];
+        
+        for (let i = 0; i < 100; i++) {
+            const confetti = document.createElement('div');
+            confetti.classList.add('confetti');
+            
+            
+            confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+            
+            
+            const size = Math.random() * 8 + 4;
+            confetti.style.width = size + 'px';
+            confetti.style.height = size + 'px';
+            
+            
+            confetti.style.left = Math.random() * 100 + '%';
+            
+        
+            confetti.style.animationDelay = Math.random() * 0.5 + 's';
+            
+        
+            confetti.style.animationDuration = Math.random() * 2 + 1.5 + 's';
+            
+            document.body.appendChild(confetti);
+            
+            // Удаление через 3 секунды
+            setTimeout(() => confetti.remove(), 3000);
+        }
+    }
+    
+    // Запуск конфетти при нажатии на кнопку
+    document.getElementById('submitBtn').addEventListener('click', showConfetti);
+</script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

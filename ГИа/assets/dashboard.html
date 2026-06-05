@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Личный кабинет | Банкетам.Нет</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo-block">
+                <div class="logo-place">
+                    <img src="/assets/img/04.png" alt="Логотип Банкетам.Нет">
+                </div>
+                <div class="logo-text">
+                    БАНКЕТАМ.НЕТ
+                    <span>царские банкеты</span>
+                </div>
+            </div>
+            <div class="global-nav">
+                <a href="index.html" class="nav-link">Главная</a>
+                <a href="register.html" class="nav-link">Регистрация</a>
+                <a href="login.html" class="nav-link">Вход</a>
+
+                <a href="booking.html" class="nav-link">Забронировать</a>
+                
+            </div>
+        </div>
+
+        <!-- Слайдер  -->
+        <div id="dashboardCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active" data-bs-interval="3000">
+                    <img src="/assets/img/unnamed.jpg" class="d-block w-100" alt="Императорский зал">
+                    <div class="carousel-caption">
+                        <h5>Императорский зал</h5>
+                        <p>До 150 гостей | Роскошь и величие</p>
+                    </div>
+                </div>
+                <div class="carousel-item" data-bs-interval="3000">
+                    <img src="/assets/img/unnamed (2).jpg" class="d-block w-100" alt="Винная терраса">
+                    <div class="carousel-caption">
+                        <h5>Винная терраса</h5>
+                        <p>До 80 гостей | Изысканные вина</p>
+                    </div>
+                </div>
+                <div class="carousel-item" data-bs-interval="3000">
+                    <img src="/assets/img/SYketSiveYo4LvDWfurQC04VAx9udTX7kYVfO.jpg" class="d-block w-100" alt="Золотая веранда">
+                    <div class="carousel-caption">
+                        <h5>Золотая веранда</h5>
+                        <p>До 100 гостей | Летние банкеты</p>
+                    </div>
+                </div>
+                <div class="carousel-item" data-bs-interval="3000">
+                    <img src="/assets/img/66155ef0748e9.jpg" class="d-block w-100" alt="Бриллиантовый зал">
+                    <div class="carousel-caption">
+                        <h5>Бриллиантовый зал</h5>
+                        <p>До 60 гостей | VIP-обслуживание</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#dashboardCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#dashboardCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+        <div class="card">
+            <div class="gold-header">
+                <h2>ЛИЧНЫЙ КАБИНЕТ</h2>
+                <p>Добро пожаловать, Иван Иванович Иванов</p>
+            </div>
+            <div class="content-section">
+                <div class="user-info">
+                    <p><strong>Email:</strong> ivan@example.com</p>
+                    <p><strong>Телефон:</strong> +7 (999) 123-45-67</p>
+                </div>
+
+                <h2>История заявок</h2>
+                <div class="requests-grid">
+                    <!-- Заявка 1: Банкет назначен (отзыв уже есть) -->
+                    <div class="request-item">
+                        <div><strong>Дата:</strong> 15.12.2024</div>
+                        <div><strong>Помещение:</strong> Императорский зал</div>
+                        <div><strong>Способ оплаты:</strong> Наличные</div>
+                        <div><strong>Статус:</strong> <span class="status-badge status-assigned">Банкет назначен</span></div>
+                        <div class="review-box">
+                            <div class="review-text">⭐ Великолепный банкет! Обслуживание на высшем уровне. Интерьеры потрясающие!</div>
+                        </div>
+                    </div>
+
+                    <!-- Заявка 2: Банкет завершён (можно оставить отзыв) -->
+                    <div class="request-item">
+                        <div><strong>Дата:</strong> 01.10.2024</div>
+                        <div><strong>Помещение:</strong> Винная терраса</div>
+                        <div><strong>Способ оплаты:</strong> Карта</div>
+                        <div><strong>Статус:</strong> <span class="status-badge status-finished">Банкет завершён</span></div>
+                        <div class="review-box">
+                            <form class="review-form" action="#" method="post">
+                                <textarea rows="3" placeholder="Оставьте ваш отзыв о мероприятии..."></textarea>
+                                <button type="submit" class="review-submit">⭐ ОТПРАВИТЬ ОТЗЫВ</button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Заявка 3: Новая (отзыв нельзя оставить) -->
+                    <div class="request-item">
+                        <div><strong>Дата:</strong> 20.12.2024</div>
+                        <div><strong>Помещение:</strong> Золотая веранда</div>
+                        <div><strong>Способ оплаты:</strong> Безналичный расчёт</div>
+                        <div><strong>Статус:</strong> <span class="status-badge status-new">Новая</span></div>
+                        <div class="review-box">
+                            <div class="review-text" style="color: #DAA520;">📝 Отзыв можно оставить только после завершения банкета</div>
+                        </div>
+                    </div>
+
+                    <!-- Заявка 4: Банкет завершён (дополнительная для примера) -->
+                    <div class="request-item">
+                        <div><strong>Дата:</strong> 05.09.2024</div>
+                        <div><strong>Помещение:</strong> Бриллиантовый зал</div>
+                        <div><strong>Способ оплаты:</strong> Наличные</div>
+                        <div><strong>Статус:</strong> <span class="status-badge status-finished">Банкет завершён</span></div>
+                        <div class="review-box">
+                            <form class="review-form" action="#" method="post">
+                                <textarea rows="3" placeholder="Оставьте ваш отзыв о мероприятии..."></textarea>
+                                <button type="submit" class="review-submit">⭐ ОТПРАВИТЬ ОТЗЫВ</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="nav-links">
+                    <a href="booking.html"> Создать новую заявку</a>
+                    <br>
+                    <a href="index.html"> Выйти (на главную)</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-copyright">© 2024 Банкетам.Нет — царские банкеты</div>
+                <div class="footer-social">
+                    <a href="#" class="social-link"><i class="bi bi-telegram"></i></a>
+                    <a href="#" class="social-link"><i class="bi bi-whatsapp"></i></a>
+                    <a href="#" class="social-link"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="bi bi-vk"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
